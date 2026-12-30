@@ -144,7 +144,6 @@
 
 //     let st = 0;
 //     let en = arr.length - 1;
-
 //     while (st<= en) {
 //         let mid = Math.floor((st+en)/2)
 
